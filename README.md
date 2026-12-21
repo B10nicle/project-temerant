@@ -4,7 +4,7 @@
 
 ## Этап X · Финальная редактура
 
-[План и статус](revision/README.md) · [Первый проход X.1: главы 7–11](revision/01-opening.md) · [Второй проход: главы 12–20](revision/02-first-part.md). [Завершение X.1](revision/03-x1-completion.md) · [Межблочный проход X.2–X.7](revision/04-cross-block.md) · [Продолжение](revision/05-x2-x7-continuation.md) · [Последовательная вычитка 48–53](revision/06-sequential-reading-048-053.md) · [Завершение X.2](revision/07-x2-completion.md). X.1 и X.2 завершены; X.3–X.7 остаются открытыми. Рабочая версия — 317 713 слов. Контрольное издание v1.0-preview сохранено без изменений.
+[План и статус](revision/README.md) · [Первый проход X.1: главы 7–11](revision/01-opening.md) · [Второй проход: главы 12–20](revision/02-first-part.md). [Завершение X.1](revision/03-x1-completion.md) · [Межблочный проход X.2–X.7](revision/04-cross-block.md) · [Продолжение](revision/05-x2-x7-continuation.md) · [Последовательная вычитка 48–53](revision/06-sequential-reading-048-053.md) · [Завершение X.2](revision/07-x2-completion.md) · [Последовательная вычитка X.3: 64–74](revision/08-x3-sequential-reading-064-074.md). X.1 и X.2 завершены; X.3–X.7 остаются открытыми. Рабочая версия — 317 717 слов. Контрольное издание v1.0-preview сохранено без изменений.
 
 ## Этап IX · Независимый литературный аудит
 
