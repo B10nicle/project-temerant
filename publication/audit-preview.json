@@ -1,0 +1,20 @@
+{
+  "source_sections": 134,
+  "source_words": 317711,
+  "cover_sha256": "85918d1d6d743269c2af110b5e8c16d71cd44af30e3646d361a80b5f388d8f54",
+  "epub": {
+    "entries": 149,
+    "manifest_items": 146,
+    "spine_items": 143,
+    "nav_links": 140,
+    "ncx_links": 140,
+    "text_sections": 134,
+    "sha256": "eeceaf9bc97d6f180055b5b482871e0ad089e6cad1bd642ed491b31841d2ccf2"
+  },
+  "fb2": {
+    "parts": 6,
+    "text_sections": 134,
+    "sha256": "441ecd3bfc1f280bc671575c5aee46ffb46d640da6e98c8b6443a44f8e1b3653",
+    "xsd": "passed"
+  }
+}

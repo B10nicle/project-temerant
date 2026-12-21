@@ -44,9 +44,9 @@ func attributed(_ chapter: Chapter) -> NSAttributedString {
     return a
 }
 func rectangular(_ f:CGRect) -> CGPath { CGPath(rect:f,transform:nil) }
-func bodyFrame(_ setter:CTFramesetter, _ start:Int, _ first:Bool, _ x:CGFloat) -> CTFrame {
+func bodyFrame(_ setter:CTFramesetter, _ start:Int, _ first:Bool, _ x:CGFloat, _ length:Int = 0) -> CTFrame {
     let heading:CGFloat = first ? 72 : 0
-    return CTFramesetterCreateFrame(setter,CFRange(location:start,length:0),rectangular(CGRect(x:x,y:bottom,width:tw,height:th-heading)),nil)
+    return CTFramesetterCreateFrame(setter,CFRange(location:start,length:length),rectangular(CGRect(x:x,y:bottom,width:tw,height:th-heading)),nil)
 }
 func pagination(_ a:NSAttributedString) -> [Int] {
     let fs=CTFramesetterCreateWithAttributedString(a)
@@ -56,7 +56,31 @@ func pagination(_ a:NSAttributedString) -> [Int] {
         let frame=bodyFrame(fs,pos,pos==0,inner)
         let range=CTFrameGetVisibleStringRange(frame)
         guard range.length>0 else { fatalError("unplaced text at \(pos)") }
-        pos += range.length
+        var cut=pos+range.length
+        // Prevent one-line paragraph fragments at page boundaries.
+        if cut<a.length {
+            let ns=a.string as NSString
+            let para=ns.paragraphRange(for:NSRange(location:cut-1,length:1))
+            let paraEnd=NSMaxRange(para)
+            if cut<paraEnd {
+                let lines=CTFrameGetLines(frame) as! [CTLine]
+                let inside=lines.map{CTLineGetStringRange($0)}.filter{$0.location>=para.location}
+                let next=bodyFrame(fs,cut,false,inner)
+                let nextLines=CTFrameGetLines(next) as! [CTLine]
+                if let firstNext=nextLines.first,let last=inside.last {
+                    let r=CTLineGetStringRange(firstNext)
+                    let orphan=inside.count==1 && para.location>pos
+                    let widow=r.location+r.length>=paraEnd
+                    if orphan { cut=para.location }
+                    else if widow {
+                        let candidate=inside.count==2 && para.location>pos ? para.location:last.location
+                        if candidate>pos { cut=candidate }
+                    }
+                }
+            }
+        }
+        precondition(cut>pos)
+        pos=cut
     }
     return starts
 }
@@ -90,7 +114,7 @@ func centerWrapped(_ s:String, font:NSFont, y:CGFloat, height:CGFloat, color:NSC
     let p=NSMutableParagraphStyle();p.alignment = .center;p.lineSpacing=3
     let a=NSAttributedString(string:s,attributes:[.font:font,.foregroundColor:color,.paragraphStyle:p])
     let fs=CTFramesetterCreateWithAttributedString(a)
-    let f=CTFramesetterCreateFrame(fs,CFRange(location:0,length:0),rectangular(CGRect(x:inner,y:y,width:tw,height:height)),nil)
+    let f=CTFramesetterCreateFrame(fs,CFRange(location:0,length:0),rectangular(CGRect(x:n%2==1 ? inner:outer,y:y,width:tw,height:height)),nil)
     precondition(CTFrameGetVisibleStringRange(f).length == a.length, "Heading clipped: \(s)")
     CTFrameDraw(f,context)
 }
@@ -135,9 +159,9 @@ for (i,c) in book.chapters.enumerated() {
         if j==0 {
             centerWrapped(c.title,font:headFont,y:H-top-61,height:58)
         }
-        let frame=bodyFrame(setter,start,j==0,x)
-        let len=CTFrameGetVisibleStringRange(frame).length
         let next=(j+1<starts[i].count) ? starts[i][j+1] : a.length
+        let frame=bodyFrame(setter,start,j==0,x,next-start)
+        let len=CTFrameGetVisibleStringRange(frame).length
         precondition(start+len==next,"Pagination changed")
         written+=len
         CTFrameDraw(frame,context)
