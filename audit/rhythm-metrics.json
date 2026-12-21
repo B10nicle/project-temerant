@@ -1,0 +1,2519 @@
+{
+  "total_sections": 134,
+  "total_words": 317711,
+  "chapters": [
+    {
+      "id": "000",
+      "title": "Пролог. До рассвета",
+      "source_sha256": "8342ee6908d4b8e5f03cc8fc844bb33e07409df0d63051082e5288cf069434da",
+      "words": 1449,
+      "fragment_words": [
+        1446
+      ],
+      "dialogue_start_percent": 36.46
+    },
+    {
+      "id": "001",
+      "title": "Глава 1. Две цены одного человека",
+      "source_sha256": "d4152258a4ddda08d8585aa7cd1a63b1189f8e5ad74ce12d2157541775e4c4bf",
+      "words": 1476,
+      "fragment_words": [
+        353,
+        1114
+      ],
+      "dialogue_start_percent": 64.52
+    },
+    {
+      "id": "002",
+      "title": "Глава 2. Последняя свободная четверть",
+      "source_sha256": "5d8eeb54a43e96e89b0ea2f55084a52ecaaed817a7b36ca38344c3690ad320a8",
+      "words": 2069,
+      "fragment_words": [
+        377,
+        572,
+        610,
+        506
+      ],
+      "dialogue_start_percent": 48.3
+    },
+    {
+      "id": "003",
+      "title": "Глава 3. Неправильные аплодисменты",
+      "source_sha256": "9f6d9fbea53009073f2574dd4b061561f892c8475cade5d7ee5f75a3294ee612",
+      "words": 2035,
+      "fragment_words": [
+        503,
+        976,
+        553
+      ],
+      "dialogue_start_percent": 36.43
+    },
+    {
+      "id": "004",
+      "title": "Глава 4. Половина размера",
+      "source_sha256": "eb4ee1152af4e7c256cdd4d70f9bc277032a4a621ec63fb7b405bf25439e7571",
+      "words": 2301,
+      "fragment_words": [
+        402,
+        443,
+        696,
+        757
+      ],
+      "dialogue_start_percent": 59.7
+    },
+    {
+      "id": "005",
+      "title": "Глава 5. Куда поставить крест",
+      "source_sha256": "41cf2f74e6ee55d3a4fb46eaab8a5ce5d7e48aa1c4ae9a06e0589960d171e653",
+      "words": 1412,
+      "fragment_words": [
+        1408
+      ],
+      "dialogue_start_percent": 63.7
+    },
+    {
+      "id": "006",
+      "title": "Глава 6. Работа для двоих",
+      "source_sha256": "e702a65eb87c77cadf974b222b589c1aa7e774aa0845f1d8dd1dd6f617991da0",
+      "words": 2335,
+      "fragment_words": [
+        427,
+        378,
+        520,
+        1006
+      ],
+      "dialogue_start_percent": 62.3
+    },
+    {
+      "id": "007",
+      "title": "Глава 7. Имя в каталоге",
+      "source_sha256": "5a50541518b7e01f7585e7e1c34efcc7c5c0926d1f4226a445acceea5fee39ab",
+      "words": 1841,
+      "fragment_words": [
+        464,
+        381,
+        787,
+        205
+      ],
+      "dialogue_start_percent": 56.93
+    },
+    {
+      "id": "008",
+      "title": "Глава 8. Железная сдача",
+      "source_sha256": "4fa8b756480c16dff4ba7b7cea7cb3be034fe9d13f87b3c5403aa565ba439e88",
+      "words": 2061,
+      "fragment_words": [
+        377,
+        456,
+        506,
+        719
+      ],
+      "dialogue_start_percent": 54.25
+    },
+    {
+      "id": "009",
+      "title": "Глава 9. Цена пустого места",
+      "source_sha256": "747e1cc3a56c6fb3896c8fa3a34247128d0d00c97a246b6e6f0c93b9e23e1b1d",
+      "words": 2065,
+      "fragment_words": [
+        396,
+        536,
+        321,
+        590,
+        218
+      ],
+      "dialogue_start_percent": 41.96
+    },
+    {
+      "id": "010",
+      "title": "Глава 10. Расходная книга",
+      "source_sha256": "42586cf86db6f9c14bc5d420ee63f14d51446f2de48b27c1ba841f8d21756cfc",
+      "words": 1183,
+      "fragment_words": [
+        302,
+        413,
+        465
+      ],
+      "dialogue_start_percent": 62.73
+    },
+    {
+      "id": "011",
+      "title": "Глава 11. Взятый воздух",
+      "source_sha256": "8ca99bfee6d2b0c2e5a15f9e0dc66ba2fe790f4e978dec6ff65080e51bd0ba93",
+      "words": 2037,
+      "fragment_words": [
+        493,
+        471,
+        658,
+        412
+      ],
+      "dialogue_start_percent": 52.91
+    },
+    {
+      "id": "012",
+      "title": "Глава 12. Под чужим почерком",
+      "source_sha256": "8b23787327d8649e62e7d11be219e69a938ada7c67b78811ffc22bdd0ef8a2c4",
+      "words": 2349,
+      "fragment_words": [
+        459,
+        468,
+        737,
+        681
+      ],
+      "dialogue_start_percent": 62.5
+    },
+    {
+      "id": "013",
+      "title": "Глава 13. Что потерял писец",
+      "source_sha256": "12bddd6f9559fdf4e414b0482d11deac6dded144c52fa01fe5bdbc11079def39",
+      "words": 2092,
+      "fragment_words": [
+        287,
+        309,
+        763,
+        729
+      ],
+      "dialogue_start_percent": 57.43
+    },
+    {
+      "id": "014",
+      "title": "Глава 14. Невидимый слушатель",
+      "source_sha256": "d4053ec5ffadbfcdbd152acb3ed9eff571531cffae36d2538e499dc540b85db6",
+      "words": 1916,
+      "fragment_words": [
+        297,
+        380,
+        347,
+        538,
+        351
+      ],
+      "dialogue_start_percent": 45.45
+    },
+    {
+      "id": "015",
+      "title": "Глава 15. До вечернего рейса",
+      "source_sha256": "93edd6f3515c1bc1cf99865d990332b52e336a0bee58fa4ba22299cea80f9c00",
+      "words": 1222,
+      "fragment_words": [
+        377,
+        841
+      ],
+      "dialogue_start_percent": 63.54
+    },
+    {
+      "id": "016",
+      "title": "Глава 16. Прилагательное",
+      "source_sha256": "38dd8695a65e9dc0f5f43d1d845bd7abb0c354d756ef7213381f9cafe5fae41d",
+      "words": 1846,
+      "fragment_words": [
+        348,
+        467,
+        663,
+        366
+      ],
+      "dialogue_start_percent": 56.29
+    },
+    {
+      "id": "017",
+      "title": "Глава 17. Три места за столом",
+      "source_sha256": "41e1f2049b1b9f70b989c70a974733aa2131b9dba73f68e93a9e2f41cf3a5aab",
+      "words": 2549,
+      "fragment_words": [
+        344,
+        517,
+        799,
+        494,
+        390
+      ],
+      "dialogue_start_percent": 60.34
+    },
+    {
+      "id": "018",
+      "title": "Глава 18. Книга без читателей",
+      "source_sha256": "8ee8d33e824f49da9af00370fe8435fb11b6f87550bcdf0843259e062d8ae7e3",
+      "words": 2360,
+      "fragment_words": [
+        187,
+        381,
+        478,
+        489,
+        821
+      ],
+      "dialogue_start_percent": 52.47
+    },
+    {
+      "id": "019",
+      "title": "Глава 19. Голос за стеной",
+      "source_sha256": "9f812d1c225e2d2091445f63cd43f3887edaf5dd49865f4ea2a3d90bf747c1b7",
+      "words": 1950,
+      "fragment_words": [
+        165,
+        552,
+        190,
+        384,
+        212,
+        198,
+        245
+      ],
+      "dialogue_start_percent": 43.61
+    },
+    {
+      "id": "020",
+      "title": "Глава 20. Вторая плата",
+      "source_sha256": "a1fe5514c87fd5ffac05c35eb69b66573c84b98609c8640e99d243c55e508121",
+      "words": 3398,
+      "fragment_words": [
+        361,
+        514,
+        534,
+        392,
+        913,
+        681
+      ],
+      "dialogue_start_percent": 43.75
+    },
+    {
+      "id": "021",
+      "title": "Глава 21. Знакомый штамп",
+      "source_sha256": "387bbe0d1776d1ba2d24b5b3c59fb1575c76adcd9fcc3293bd62803b31261a19",
+      "words": 1484,
+      "fragment_words": [
+        744,
+        509,
+        228
+      ],
+      "dialogue_start_percent": 58.33
+    },
+    {
+      "id": "022",
+      "title": "Глава 22. Право на выписку",
+      "source_sha256": "b558d01a9d2473e9ba757f91a3821c16873f93e44c94ca8da978567d0f223035",
+      "words": 1598,
+      "fragment_words": [
+        1594
+      ],
+      "dialogue_start_percent": 66.92
+    },
+    {
+      "id": "023",
+      "title": "Глава 23. Пропавшая принцесса",
+      "source_sha256": "32013a287968e31ca2a857f903f2dfa643d68ae9119043941281a3fa3e30aa2a",
+      "words": 1775,
+      "fragment_words": [
+        1304,
+        468
+      ],
+      "dialogue_start_percent": 59.5
+    },
+    {
+      "id": "024",
+      "title": "Глава 24. Четыре свидетеля",
+      "source_sha256": "515ca177e523f1a0fb321e6b69800064499d6bab36766aaa7b222d16cb23e767",
+      "words": 2030,
+      "fragment_words": [
+        552,
+        511,
+        964
+      ],
+      "dialogue_start_percent": 48.39
+    },
+    {
+      "id": "025",
+      "title": "Глава 25. Неровная буква",
+      "source_sha256": "0d1dfea320e2177c3c62b112a9e2bcdeb7dd9dd22a495cf45fe431d89f2ad9f4",
+      "words": 2239,
+      "fragment_words": [
+        525,
+        842,
+        490,
+        379
+      ],
+      "dialogue_start_percent": 44.72
+    },
+    {
+      "id": "026",
+      "title": "Глава 26. Незаконная копия",
+      "source_sha256": "492bc661d3fc0e1c943c6f63ba5a04aa3fe0dc956e79682584755ea8710b8ae5",
+      "words": 2319,
+      "fragment_words": [
+        426,
+        622,
+        377,
+        347,
+        544
+      ],
+      "dialogue_start_percent": 58.01
+    },
+    {
+      "id": "027",
+      "title": "Глава 27. Тяжесть печати",
+      "source_sha256": "6265468b91f47d314741ebbfec71d413c92d412fa219a42eec26ebbc50e52a39",
+      "words": 1141,
+      "fragment_words": [
+        960,
+        178
+      ],
+      "dialogue_start_percent": 64.55
+    },
+    {
+      "id": "028",
+      "title": "Глава 28. Ключ Сима",
+      "source_sha256": "151cd599718f464821b298c4a023c4b283854151352c34f834bd89a40a494dd7",
+      "words": 2144,
+      "fragment_words": [
+        252,
+        460,
+        520,
+        676,
+        233
+      ],
+      "dialogue_start_percent": 58.6
+    },
+    {
+      "id": "029",
+      "title": "Глава 29. Два билета",
+      "source_sha256": "6c0e95c25ffa0fbfee76673c792896a5d4415c880394945f4933c6b7cd1cf154",
+      "words": 2293,
+      "fragment_words": [
+        300,
+        430,
+        494,
+        200,
+        661,
+        205
+      ],
+      "dialogue_start_percent": 58.86
+    },
+    {
+      "id": "030",
+      "title": "Глава 30. Чужая сторона доски",
+      "source_sha256": "d806072f1b33bf126e5d8b5ab4465dd9e9b7d32aaa497c342c3b911a22ecc937",
+      "words": 2327,
+      "fragment_words": [
+        442,
+        556,
+        745,
+        580
+      ],
+      "dialogue_start_percent": 61.63
+    },
+    {
+      "id": "031",
+      "title": "Глава 31. Бедная родственница",
+      "source_sha256": "0f23fafbd4c55257fb95ba279f4a18b2efdeaff61ef378604349ecfb4ccc8125",
+      "words": 2588,
+      "fragment_words": [
+        375,
+        513,
+        1697
+      ],
+      "dialogue_start_percent": 57.56
+    },
+    {
+      "id": "032",
+      "title": "Глава 32. Имя в приходной книге",
+      "source_sha256": "9aa7074de6cf48c86fc1fe3325e32d21b8778ab4d4b74d037864c9ca14da67f0",
+      "words": 3522,
+      "fragment_words": [
+        327,
+        404,
+        535,
+        544,
+        265,
+        703,
+        739
+      ],
+      "dialogue_start_percent": 51.81
+    },
+    {
+      "id": "033",
+      "title": "Глава 33. Как звали мать",
+      "source_sha256": "8a82bcee0009332d85e8ce8287159bb316015d8d3afa09ec9d96ec322c763d92",
+      "words": 1466,
+      "fragment_words": [
+        555,
+        907
+      ],
+      "dialogue_start_percent": 69.6
+    },
+    {
+      "id": "034",
+      "title": "Глава 34. Плата за молчание",
+      "source_sha256": "50093a695e30ded5670f14725e1997fff15bd9a1134e51478cdeb8b008597ae9",
+      "words": 2430,
+      "fragment_words": [
+        445,
+        898,
+        1083
+      ],
+      "dialogue_start_percent": 60.45
+    },
+    {
+      "id": "035",
+      "title": "Глава 35. Узел на дереве",
+      "source_sha256": "0761092ec6e7355b6e094f4b1efcbea3e78a2fae1b51adc116f2d48b467a929c",
+      "words": 2607,
+      "fragment_words": [
+        429,
+        806,
+        1094,
+        274
+      ],
+      "dialogue_start_percent": 60.45
+    },
+    {
+      "id": "036",
+      "title": "Глава 36. Пропущенный двор",
+      "source_sha256": "8faf9dfdc6bfa2338065714bf51e47afc3b2b90112396779b84a94b085d78db2",
+      "words": 2501,
+      "fragment_words": [
+        358,
+        817,
+        857,
+        466
+      ],
+      "dialogue_start_percent": 64.12
+    },
+    {
+      "id": "037",
+      "title": "Глава 37. Представитель короны",
+      "source_sha256": "7450be514853835dae0116f2e771e7a3a3ecc4d6f7423e710e243f0efcd2b4aa",
+      "words": 2569,
+      "fragment_words": [
+        262,
+        529,
+        474,
+        1301
+      ],
+      "dialogue_start_percent": 58.9
+    },
+    {
+      "id": "038",
+      "title": "Глава 38. Раньше света",
+      "source_sha256": "0c980199829dfcd4947f3ab0ca0547ba46d97c62c184fcde0f5f5557cb698d6d",
+      "words": 1431,
+      "fragment_words": [
+        447,
+        981
+      ],
+      "dialogue_start_percent": 69.44
+    },
+    {
+      "id": "039",
+      "title": "Глава 39. Долгий путь письма",
+      "source_sha256": "a648bdf80d5c063891b071db7db159aee1154ff3eee2f19c9b34624bc7a1ad3c",
+      "words": 2309,
+      "fragment_words": [
+        411,
+        488,
+        344,
+        455,
+        607
+      ],
+      "dialogue_start_percent": 52.86
+    },
+    {
+      "id": "040",
+      "title": "Глава 40. Копия для отца",
+      "source_sha256": "825a46b547815ec4571ceb69970a1c248d84bee64a92680f7ed9fc33f5966dd4",
+      "words": 2369,
+      "fragment_words": [
+        433,
+        320,
+        760,
+        852
+      ],
+      "dialogue_start_percent": 47.68
+    },
+    {
+      "id": "041",
+      "title": "Глава 41. Повторить с начала",
+      "source_sha256": "84ed20ac31610008281cf472435c1afc0bc11436fc01bf126a458fb268ea3162",
+      "words": 3868,
+      "fragment_words": [
+        269,
+        695,
+        505,
+        544,
+        521,
+        864,
+        466
+      ],
+      "dialogue_start_percent": 20.0
+    },
+    {
+      "id": "042",
+      "title": "Глава 42. Условие проезда",
+      "source_sha256": "ea2816b5b4ac4545c33e0ecd67ef862288e9f9ea081e8fbe29e3e797955c2ee2",
+      "words": 2834,
+      "fragment_words": [
+        496,
+        404,
+        1235,
+        696
+      ],
+      "dialogue_start_percent": 61.46
+    },
+    {
+      "id": "043",
+      "title": "Глава 43. Вместо карты",
+      "source_sha256": "25e73ffb7c52caa67f36332c13d48c311a06bc83070986365eb717b97437c2cf",
+      "words": 1540,
+      "fragment_words": [
+        628,
+        909
+      ],
+      "dialogue_start_percent": 71.43
+    },
+    {
+      "id": "044",
+      "title": "Глава 44. Следом за собственной тайной",
+      "source_sha256": "2132ff33ad32dcc8d848f017e4783ec3e07fc43c79ff7bf8b01e3d7c3de12987",
+      "words": 2495,
+      "fragment_words": [
+        382,
+        758,
+        633,
+        717
+      ],
+      "dialogue_start_percent": 58.55
+    },
+    {
+      "id": "045",
+      "title": "Глава 45. Лейт считает колёса",
+      "source_sha256": "f97e979d11d692241661e3edd2e073e0b03ea54bd02bff35ad0158107076da9d",
+      "words": 2670,
+      "fragment_words": [
+        131,
+        481,
+        436,
+        539,
+        716,
+        363
+      ],
+      "dialogue_start_percent": 58.15
+    },
+    {
+      "id": "046",
+      "title": "Глава 46. За пустой рейс",
+      "source_sha256": "1172e14ec02e99a382597e4b09b005d70d2bda466015910e057caf45018cd9cb",
+      "words": 2670,
+      "fragment_words": [
+        360,
+        629,
+        705,
+        972
+      ],
+      "dialogue_start_percent": 65.9
+    },
+    {
+      "id": "047",
+      "title": "Глава 47. Семейный ужин",
+      "source_sha256": "d5e0246b300ea8e22e7e2cddb492edb7592b11d13a8ebea6150b12970d54e257",
+      "words": 2740,
+      "fragment_words": [
+        516,
+        334,
+        558,
+        936,
+        393
+      ],
+      "dialogue_start_percent": 61.58
+    },
+    {
+      "id": "048",
+      "title": "Глава 48. Два берега",
+      "source_sha256": "a80eb062213c8cda40aebe5633ebc35f6ce3e78ebfb109272579d49438b7b4d5",
+      "words": 3714,
+      "fragment_words": [
+        523,
+        363,
+        570,
+        736,
+        464,
+        487,
+        568
+      ],
+      "dialogue_start_percent": 44.44
+    },
+    {
+      "id": "049",
+      "title": "Глава 49. Полпенни",
+      "source_sha256": "9f07c98e15625c63b3ac9b1f78cdfc0d77781cee6bbf68f23690650c20519787",
+      "words": 1295,
+      "fragment_words": [
+        364,
+        929
+      ],
+      "dialogue_start_percent": 65.56
+    },
+    {
+      "id": "050",
+      "title": "Глава 50. Окно для перехода",
+      "source_sha256": "9d4d01113c60bf3ae8a4d35ff7f1f32177dcabd09a09cc6481480dabf8ffd57b",
+      "words": 2513,
+      "fragment_words": [
+        319,
+        602,
+        915,
+        673
+      ],
+      "dialogue_start_percent": 50.34
+    },
+    {
+      "id": "051",
+      "title": "Глава 51. За последней звездой",
+      "source_sha256": "08f732846fc14af49db7129d628f0e24b6f6e0c41a491dfa2e54278cbd1c31f9",
+      "words": 2376,
+      "fragment_words": [
+        607,
+        579,
+        1186
+      ],
+      "dialogue_start_percent": 20.18
+    },
+    {
+      "id": "052",
+      "title": "Глава 52. Два плохих часовщика",
+      "source_sha256": "1f8836d5224e1fa303a551f9577414388b483ed524084474d7dc691f281957df",
+      "words": 2521,
+      "fragment_words": [
+        404,
+        553,
+        777,
+        783
+      ],
+      "dialogue_start_percent": 55.34
+    },
+    {
+      "id": "053",
+      "title": "Глава 53. Путь к обещанию",
+      "source_sha256": "b93fffc575453cf7223e6a0a28b5200532daa87f0db814fbf4cea87e15bddcab",
+      "words": 2346,
+      "fragment_words": [
+        327,
+        1136,
+        879
+      ],
+      "dialogue_start_percent": 49.42
+    },
+    {
+      "id": "054",
+      "title": "Глава 54. Последняя строфа",
+      "source_sha256": "9d0fb9662fe34f4cc76081a78a5ac96b7453d1322c38e962077d8c241b5c11bd",
+      "words": 2355,
+      "fragment_words": [
+        147,
+        328,
+        799,
+        466,
+        612
+      ],
+      "dialogue_start_percent": 43.48
+    },
+    {
+      "id": "055",
+      "title": "Глава 55. Незваная воля",
+      "source_sha256": "8ada415b87a914290f74bdf7c67d2f3b874b1c319e3cdede5b153eb8ec913980",
+      "words": 2602,
+      "fragment_words": [
+        348,
+        571,
+        427,
+        533,
+        720
+      ],
+      "dialogue_start_percent": 50.23
+    },
+    {
+      "id": "056",
+      "title": "Глава 56. Два неба",
+      "source_sha256": "9251b4ed624e397d9e7a6cd7604fb9f75418e5068328e59fd6a9ff4dcf9ce05f",
+      "words": 1957,
+      "fragment_words": [
+        285,
+        585,
+        448,
+        341,
+        295
+      ],
+      "dialogue_start_percent": 56.88
+    },
+    {
+      "id": "057",
+      "title": "Глава 57. Чужое воспоминание",
+      "source_sha256": "5187e66ddb50664e09538aaa30ac037cbddd36f4b1aa99e2b90ec737ec9a8238",
+      "words": 1278,
+      "fragment_words": [
+        415,
+        370,
+        490
+      ],
+      "dialogue_start_percent": 64.66
+    },
+    {
+      "id": "058",
+      "title": "Глава 58. Первая встреча троих",
+      "source_sha256": "c2fc3d434e6ab8c997f3a347e08516f6297f32cd4cef5cb57b4ec1b227582d4d",
+      "words": 1986,
+      "fragment_words": [
+        268,
+        402,
+        651,
+        661
+      ],
+      "dialogue_start_percent": 53.1
+    },
+    {
+      "id": "059",
+      "title": "Глава 59. Кто кончил песню",
+      "source_sha256": "b21ff70f49339869e0bd74c47813a9fad456f02e16d792cf32c78e5fa949420c",
+      "words": 2760,
+      "fragment_words": [
+        148,
+        252,
+        991,
+        793,
+        572
+      ],
+      "dialogue_start_percent": 60.0
+    },
+    {
+      "id": "060",
+      "title": "Глава 60. Ясень",
+      "source_sha256": "2bd386049246389384d6b44d1006bd1e276edcbffaf7ef5d789337f123d6917c",
+      "words": 2250,
+      "fragment_words": [
+        316,
+        1062,
+        393,
+        477
+      ],
+      "dialogue_start_percent": 47.9
+    },
+    {
+      "id": "061",
+      "title": "Глава 61. Имена, которых не будет",
+      "source_sha256": "2246330273e0e5cc7139d0a8ba24054d429d79f9ad9bd35ed01526259bd700e2",
+      "words": 1856,
+      "fragment_words": [
+        348,
+        622,
+        881
+      ],
+      "dialogue_start_percent": 41.32
+    },
+    {
+      "id": "062",
+      "title": "Глава 62. Перерыв между сменами",
+      "source_sha256": "ae0b9295f586eaa9cd77a479284b8f558f44f07118861ed6e06ae3cb48b8fe6b",
+      "words": 2351,
+      "fragment_words": [
+        334,
+        523,
+        421,
+        339,
+        485,
+        245
+      ],
+      "dialogue_start_percent": 51.18
+    },
+    {
+      "id": "063",
+      "title": "Глава 63. Деньги за обход",
+      "source_sha256": "8701cade1f49df471767e9cd463723ae65d71e503cf6888f2e9276a1f1a01df3",
+      "words": 2479,
+      "fragment_words": [
+        722,
+        406,
+        797,
+        281,
+        269
+      ],
+      "dialogue_start_percent": 55.79
+    },
+    {
+      "id": "064",
+      "title": "Глава 64. Раньше отправления",
+      "source_sha256": "ca1fb5b77fde241e245d1dbc9f72acb750ee509f4d394c73b9f930e83304da81",
+      "words": 3404,
+      "fragment_words": [
+        248,
+        577,
+        489,
+        369,
+        367,
+        359,
+        562,
+        430
+      ],
+      "dialogue_start_percent": 44.23
+    },
+    {
+      "id": "065",
+      "title": "Глава 65. Середина дня",
+      "source_sha256": "00909471e707938e6b142cc08a611f51597d9eaba88ef4fabd890ec00789c74b",
+      "words": 1265,
+      "fragment_words": [
+        524,
+        738
+      ],
+      "dialogue_start_percent": 67.62
+    },
+    {
+      "id": "066",
+      "title": "Глава 66. Один колокол",
+      "source_sha256": "d2df055b6b38fd270cebaecb47700f3deae42815e6c2bbb6155b7638dd0319a6",
+      "words": 2966,
+      "fragment_words": [
+        418,
+        459,
+        677,
+        470,
+        661,
+        278
+      ],
+      "dialogue_start_percent": 50.79
+    },
+    {
+      "id": "067",
+      "title": "Глава 67. Приём на площади",
+      "source_sha256": "b5c4e28023bc99d8ef20e77db4cd4ff0efef70c00b6424b75cc1464e6895874c",
+      "words": 2221,
+      "fragment_words": [
+        209,
+        438,
+        452,
+        302,
+        612,
+        204
+      ],
+      "dialogue_start_percent": 41.94
+    },
+    {
+      "id": "068",
+      "title": "Глава 68. Колёса за дверью",
+      "source_sha256": "ebbd237f09397e988790b8dee63437cfe65c3f335e99ed3656366acdb617c69c",
+      "words": 1146,
+      "fragment_words": [
+        523,
+        619
+      ],
+      "dialogue_start_percent": 59.57
+    },
+    {
+      "id": "069",
+      "title": "Глава 69. Поэту полагается серебро",
+      "source_sha256": "071c2daf9063cc8f23f7ab14de1565b9ea623b9e47e6da51f3a133dfa0bbf5d2",
+      "words": 2270,
+      "fragment_words": [
+        434,
+        331,
+        754,
+        747
+      ],
+      "dialogue_start_percent": 47.62
+    },
+    {
+      "id": "070",
+      "title": "Глава 70. Поручитель",
+      "source_sha256": "8f02ff52c0d9a42daa957b7b4a099bdbdf9ea304a0064d2d9f6bfee155631544",
+      "words": 2875,
+      "fragment_words": [
+        296,
+        563,
+        884,
+        909,
+        221
+      ],
+      "dialogue_start_percent": 64.66
+    },
+    {
+      "id": "071",
+      "title": "Глава 71. По другую сторону",
+      "source_sha256": "2f7491cc90b01c47d7760be5ff25b46f64098db80c269ac83c7e566c0498cfdc",
+      "words": 3008,
+      "fragment_words": [
+        720,
+        522,
+        910,
+        739,
+        113
+      ],
+      "dialogue_start_percent": 46.24
+    },
+    {
+      "id": "072",
+      "title": "Глава 72. Поимённо",
+      "source_sha256": "43cb5d074f312cdafe767e421a07bb2d6fd3673bb4829e932b47db801de8e4f7",
+      "words": 3061,
+      "fragment_words": [
+        433,
+        586,
+        1114,
+        545,
+        381
+      ],
+      "dialogue_start_percent": 51.75
+    },
+    {
+      "id": "073",
+      "title": "Глава 73. Семь пустых строк",
+      "source_sha256": "b8f2b1a51ed04a848d28b5a0d76a7dc835feb88496936e05541aa4445689c422",
+      "words": 2564,
+      "fragment_words": [
+        188,
+        564,
+        683,
+        890,
+        235
+      ],
+      "dialogue_start_percent": 41.61
+    },
+    {
+      "id": "074",
+      "title": "Глава 74. Чем вы их считали",
+      "source_sha256": "8620bade65dfd33fe506d9b1653f749f430f405ba69cdce075b75c64a4570ad3",
+      "words": 1521,
+      "fragment_words": [
+        510,
+        512,
+        494
+      ],
+      "dialogue_start_percent": 62.5
+    },
+    {
+      "id": "075",
+      "title": "Глава 75. Плата за ожидание",
+      "source_sha256": "a459470cfe80f4dc34e59215244c7f202bbb71d39d29da8b6b2ef8b7519087a7",
+      "words": 2779,
+      "fragment_words": [
+        333,
+        588,
+        858,
+        748,
+        248
+      ],
+      "dialogue_start_percent": 52.76
+    },
+    {
+      "id": "076",
+      "title": "Глава 76. Из-под настила",
+      "source_sha256": "654008daf7d9e33bd3c9d33f5a3a6cff56b8a25dbbdc688c4a8eb86de02b48e4",
+      "words": 2821,
+      "fragment_words": [
+        193,
+        480,
+        438,
+        564,
+        722,
+        421
+      ],
+      "dialogue_start_percent": 42.92
+    },
+    {
+      "id": "077",
+      "title": "Глава 77. Первый погибший",
+      "source_sha256": "6a833714124350dbb3624b03d30d9956cce64df423cf2c3087828bd5f07dd5bc",
+      "words": 2982,
+      "fragment_words": [
+        435,
+        590,
+        609,
+        403,
+        380,
+        562
+      ],
+      "dialogue_start_percent": 42.73
+    },
+    {
+      "id": "078",
+      "title": "Глава 78. Без пассажирских голосов",
+      "source_sha256": "913133a178231b8d01375870efc63a4ea95733d681fc72c0b6314c67d108381d",
+      "words": 3606,
+      "fragment_words": [
+        421,
+        764,
+        894,
+        617,
+        906
+      ],
+      "dialogue_start_percent": 30.5
+    },
+    {
+      "id": "079",
+      "title": "Глава 79. Два листа",
+      "source_sha256": "f749a378d9e125f0e4b014ad92d8d218773341e57c86e868b3135cdd81509963",
+      "words": 2551,
+      "fragment_words": [
+        279,
+        464,
+        376,
+        865,
+        564
+      ],
+      "dialogue_start_percent": 41.56
+    },
+    {
+      "id": "080",
+      "title": "Глава 80. Ответ за подписью «Дианне»",
+      "source_sha256": "5128bf61e0af054f0ea6d889b1db1a46b8be85754b1c9985cb9d91256e4e27cb",
+      "words": 2652,
+      "fragment_words": [
+        434,
+        534,
+        982,
+        697
+      ],
+      "dialogue_start_percent": 23.91
+    },
+    {
+      "id": "081",
+      "title": "Глава 81. Сколько было вопросов",
+      "source_sha256": "df461f9b7fb9a3fbd3d98b381f158a6c24ffa490eb91bcba9a9692ea4dc53acd",
+      "words": 1469,
+      "fragment_words": [
+        395,
+        798,
+        272
+      ],
+      "dialogue_start_percent": 64.42
+    },
+    {
+      "id": "082",
+      "title": "Глава 82. Неучтённый свидетель",
+      "source_sha256": "9d7a7d3fadc02afddef59df9c96097b7e8108512a86543bd87dc495ef36aabb6",
+      "words": 3633,
+      "fragment_words": [
+        784,
+        870,
+        644,
+        1332
+      ],
+      "dialogue_start_percent": 36.65
+    },
+    {
+      "id": "083",
+      "title": "Глава 83. Срок вышел",
+      "source_sha256": "9460b1b0a45a3e5de9a1cca70dd44b83213726f92ad6669511071354964d2dc1",
+      "words": 2845,
+      "fragment_words": [
+        384,
+        907,
+        780,
+        771
+      ],
+      "dialogue_start_percent": 51.35
+    },
+    {
+      "id": "084",
+      "title": "Глава 84. Цезура",
+      "source_sha256": "b95f6fe1a9121a644d33f6966dc8077cc24fb0fffb2a7312ca893e11de9e86e2",
+      "words": 2945,
+      "fragment_words": [
+        176,
+        317,
+        963,
+        623,
+        481,
+        383
+      ],
+      "dialogue_start_percent": 28.17
+    },
+    {
+      "id": "085",
+      "title": "Глава 85. Разбитая площадь",
+      "source_sha256": "9aecff41e789a78e282f7067e3e3e3712bb6cccd5b5f3296a70e854cad6e8d2b",
+      "words": 3498,
+      "fragment_words": [
+        353,
+        697,
+        1410,
+        624,
+        411
+      ],
+      "dialogue_start_percent": 31.77
+    },
+    {
+      "id": "086",
+      "title": "Глава 86. Двое у ворот",
+      "source_sha256": "ba655dfe5465d6d32028b2fdb37c722f6366133d708b5c7ea812025caeaddc08",
+      "words": 2446,
+      "fragment_words": [
+        244,
+        551,
+        914,
+        575,
+        158
+      ],
+      "dialogue_start_percent": 28.03
+    },
+    {
+      "id": "087",
+      "title": "Глава 87. Один и тот же фонтан",
+      "source_sha256": "c906f4414a10705e6633ebcf619cb3925502665309e320ba0be620bba3085be7",
+      "words": 1399,
+      "fragment_words": [
+        338,
+        829,
+        226
+      ],
+      "dialogue_start_percent": 65.45
+    },
+    {
+      "id": "088",
+      "title": "Глава 88. Под пологом",
+      "source_sha256": "420eb0c37b0e4534b7f53bac5f454b5ae1cd3aa6aa91ece8cdad1c6b2b8c6ee1",
+      "words": 2793,
+      "fragment_words": [
+        405,
+        317,
+        845,
+        1223
+      ],
+      "dialogue_start_percent": 46.84
+    },
+    {
+      "id": "089",
+      "title": "Глава 89. По дороге никто не идёт",
+      "source_sha256": "02cdff2152055a8e0ca5730a599f29522fa7c588e61d6b0ef00d02307f0163d9",
+      "words": 2814,
+      "fragment_words": [
+        333,
+        504,
+        577,
+        788,
+        606
+      ],
+      "dialogue_start_percent": 48.07
+    },
+    {
+      "id": "090",
+      "title": "Глава 90. Зубы в коробке",
+      "source_sha256": "59b4841c1fbe516414622f947e8566f259f276701564fa0407e1079f3a7b89ea",
+      "words": 3640,
+      "fragment_words": [
+        498,
+        377,
+        786,
+        286,
+        1038,
+        651
+      ],
+      "dialogue_start_percent": 56.68
+    },
+    {
+      "id": "091",
+      "title": "Глава 91. Две фразы",
+      "source_sha256": "cb0cbab2f8be2d718a12bd137129a494feb4d9913a631c02be864a448266d82f",
+      "words": 1372,
+      "fragment_words": [
+        258,
+        431,
+        680
+      ],
+      "dialogue_start_percent": 63.25
+    },
+    {
+      "id": "092",
+      "title": "Глава 92. Кого видели дети",
+      "source_sha256": "e92e2dd181e54f9cc8b501f097393069e7c66b790ac28891a329ecec8000f5f9",
+      "words": 2466,
+      "fragment_words": [
+        374,
+        651,
+        432,
+        683,
+        322
+      ],
+      "dialogue_start_percent": 53.61
+    },
+    {
+      "id": "093",
+      "title": "Глава 93. Седьмой двор",
+      "source_sha256": "b93421fa0c6206e11403f84486eff749281e3fe04a674f895b60f3f64888480a",
+      "words": 2575,
+      "fragment_words": [
+        387,
+        569,
+        857,
+        150,
+        385,
+        224
+      ],
+      "dialogue_start_percent": 49.72
+    },
+    {
+      "id": "094",
+      "title": "Глава 94. Книга потерь",
+      "source_sha256": "f7cf986c2de880ba6f02896d2697621c2b759690e44a8a8bd300715c029d3f89",
+      "words": 2651,
+      "fragment_words": [
+        502,
+        372,
+        699,
+        348,
+        727
+      ],
+      "dialogue_start_percent": 54.21
+    },
+    {
+      "id": "095",
+      "title": "Глава 95. Два поручителя",
+      "source_sha256": "e77d2142ae3cd6da8b0949dc8a0a8bb80a4e5120a8c257be27f63bb4859c2f35",
+      "words": 2887,
+      "fragment_words": [
+        215,
+        427,
+        445,
+        744,
+        464,
+        589
+      ],
+      "dialogue_start_percent": 56.52
+    },
+    {
+      "id": "096",
+      "title": "Глава 96. Сколько стоит поручитель",
+      "source_sha256": "9fc4873fdbe80a182fd54037da04554e8a4fe589c0230c9a50f417ac7102688a",
+      "words": 1213,
+      "fragment_words": [
+        215,
+        994
+      ],
+      "dialogue_start_percent": 58.51
+    },
+    {
+      "id": "097",
+      "title": "Глава 97. Свободная комната",
+      "source_sha256": "53676d3a472014d3b1074f89ba24748ad7ffdae91dc00efaa4d120f642414897",
+      "words": 2369,
+      "fragment_words": [
+        214,
+        424,
+        763,
+        965
+      ],
+      "dialogue_start_percent": 53.61
+    },
+    {
+      "id": "098",
+      "title": "Глава 98. Цена перевала",
+      "source_sha256": "4839955db1ba08ebe6699c984880431f19057e2adccea9f8cb35dbdde9cf72e2",
+      "words": 4039,
+      "fragment_words": [
+        335,
+        221,
+        451,
+        979,
+        365,
+        259,
+        466,
+        436,
+        524
+      ],
+      "dialogue_start_percent": 38.35
+    },
+    {
+      "id": "099",
+      "title": "Глава 99. Право на копию",
+      "source_sha256": "e843a76208a6b9526184323f1d856ead1006880a3cf22a57f23d44bb8510ce2c",
+      "words": 2532,
+      "fragment_words": [
+        136,
+        542,
+        1093,
+        757
+      ],
+      "dialogue_start_percent": 60.67
+    },
+    {
+      "id": "100",
+      "title": "Глава 100. Признание",
+      "source_sha256": "163e6c3f5c749c1a5113ab8cd4b144ea1719af9989d953bd058fedfc74712cdb",
+      "words": 2572,
+      "fragment_words": [
+        215,
+        434,
+        959,
+        962
+      ],
+      "dialogue_start_percent": 58.29
+    },
+    {
+      "id": "101",
+      "title": "Глава 101. Бремя",
+      "source_sha256": "78212074c18e5fcba953d4f3bcc4df6840b1aa9d586db6d5bfb6e006e874e740",
+      "words": 2793,
+      "fragment_words": [
+        487,
+        543,
+        525,
+        641,
+        595
+      ],
+      "dialogue_start_percent": 40.14
+    },
+    {
+      "id": "102",
+      "title": "Глава 102. Люди с полномочиями",
+      "source_sha256": "1c05276e589a1796e523737ea62e3f0eb85e01b97cd93c631c30e9cde23ee4b0",
+      "words": 3076,
+      "fragment_words": [
+        387,
+        333,
+        1046,
+        398,
+        908
+      ],
+      "dialogue_start_percent": 59.34
+    },
+    {
+      "id": "103",
+      "title": "Глава 103. На обороте",
+      "source_sha256": "3d78c7cf6f7e3467388e57cf320831e533d53e5a313ab1883801a9540444b0a7",
+      "words": 1429,
+      "fragment_words": [
+        534,
+        892
+      ],
+      "dialogue_start_percent": 68.33
+    },
+    {
+      "id": "104",
+      "title": "Глава 104. Семь конвертов",
+      "source_sha256": "641c22502c410dd6ac4803c844617ddc9cb64fc0d6ee403f3a9611615afa8bca",
+      "words": 2436,
+      "fragment_words": [
+        305,
+        385,
+        740,
+        1003
+      ],
+      "dialogue_start_percent": 58.28
+    },
+    {
+      "id": "105",
+      "title": "Глава 105. Ангел переправы",
+      "source_sha256": "17d022052c277e3bed33065e76c33b08d9b9159567f1763fb3cf14db653a9d16",
+      "words": 3767,
+      "fragment_words": [
+        450,
+        327,
+        608,
+        854,
+        839,
+        686
+      ],
+      "dialogue_start_percent": 52.91
+    },
+    {
+      "id": "106",
+      "title": "Глава 106. Утраченная одежда",
+      "source_sha256": "afb54947abc067d2956b4c8371429af35269cf0b0819f4ca393ea4000adee3ae",
+      "words": 2613,
+      "fragment_words": [
+        407,
+        411,
+        357,
+        370,
+        642,
+        423
+      ],
+      "dialogue_start_percent": 50.0
+    },
+    {
+      "id": "107",
+      "title": "Глава 107. Комната внизу",
+      "source_sha256": "d0a0478b375a2f9a9bed8e31668741a0abef1002630f32d55d95e67af37d7f0b",
+      "words": 2709,
+      "fragment_words": [
+        348,
+        466,
+        283,
+        450,
+        320,
+        305,
+        534
+      ],
+      "dialogue_start_percent": 42.93
+    },
+    {
+      "id": "108",
+      "title": "Глава 108. К завтраку",
+      "source_sha256": "1002952597943af3cc81cab56c678e2d3d3e9ad20248d1171309af1461334173",
+      "words": 2759,
+      "fragment_words": [
+        236,
+        510,
+        394,
+        328,
+        1288
+      ],
+      "dialogue_start_percent": 58.37
+    },
+    {
+      "id": "109",
+      "title": "Глава 109. Следующий владелец",
+      "source_sha256": "4e2678f110a5e7238998cf9998be1e1bf03d2fdcae9f219a2190728d88a4d4ee",
+      "words": 2361,
+      "fragment_words": [
+        332,
+        319,
+        425,
+        370,
+        791,
+        121
+      ],
+      "dialogue_start_percent": 40.14
+    },
+    {
+      "id": "110",
+      "title": "Глава 110. Имена на полях",
+      "source_sha256": "8051c4b2e9c0e61756e5cdd3afa8e8be25a8854086efa10f185fea86341e0612",
+      "words": 1431,
+      "fragment_words": [
+        301,
+        668,
+        458
+      ],
+      "dialogue_start_percent": 64.71
+    },
+    {
+      "id": "111",
+      "title": "Глава 111. Перед слушанием",
+      "source_sha256": "742b7eb73d07a9d89b4ada71d1d875c883f7ce9032f8aa122a92846f08cb3cd9",
+      "words": 2462,
+      "fragment_words": [
+        196,
+        638,
+        467,
+        657,
+        501
+      ],
+      "dialogue_start_percent": 56.62
+    },
+    {
+      "id": "112",
+      "title": "Глава 112. Да",
+      "source_sha256": "06f4795d7a9408cc14145209f3fd7cd228867ba2f6c9de06f0a80432ac665793",
+      "words": 3777,
+      "fragment_words": [
+        440,
+        276,
+        498,
+        534,
+        707,
+        801,
+        519
+      ],
+      "dialogue_start_percent": 58.66
+    },
+    {
+      "id": "113",
+      "title": "Глава 113. День неявки",
+      "source_sha256": "92110b2cb6e3a0b3740c65f0729c5e2fb0fddaf85652235074d921ab33f664bc",
+      "words": 1670,
+      "fragment_words": [
+        278,
+        230,
+        208,
+        568,
+        379
+      ],
+      "dialogue_start_percent": 44.44
+    },
+    {
+      "id": "114",
+      "title": "Глава 114. Лишняя лошадь",
+      "source_sha256": "d9eaf0c18b521b02826188317d8af664da52437c9a80fc0682b06858a276f253",
+      "words": 1765,
+      "fragment_words": [
+        253,
+        438,
+        253,
+        603,
+        215
+      ],
+      "dialogue_start_percent": 56.38
+    },
+    {
+      "id": "115",
+      "title": "Глава 115. У ворот Хэпа",
+      "source_sha256": "3eacb9805db3e8d2df52c34afcd5b14e07f27ea15c53a82d760fe70a9c4dd216",
+      "words": 1842,
+      "fragment_words": [
+        510,
+        597,
+        731
+      ],
+      "dialogue_start_percent": 61.32
+    },
+    {
+      "id": "116",
+      "title": "Глава 116. Место для разворота",
+      "source_sha256": "6672fbffef069a871e271f3d8498e9b8d9e01f7e982223d456988a24b93af28c",
+      "words": 1937,
+      "fragment_words": [
+        126,
+        281,
+        279,
+        397,
+        324,
+        526
+      ],
+      "dialogue_start_percent": 50.45
+    },
+    {
+      "id": "117",
+      "title": "Глава 117. Пока сохнет раствор",
+      "source_sha256": "9107fb0c37dbdb1966508443d28c554d5f786575b9eddda2221b82389cc40249",
+      "words": 2198,
+      "fragment_words": [
+        143,
+        376,
+        332,
+        678,
+        223,
+        442
+      ],
+      "dialogue_start_percent": 47.06
+    },
+    {
+      "id": "118",
+      "title": "Глава 118. Вещи Оррена",
+      "source_sha256": "732d359e0905ba5ef436db52ae436c1da73946754c7dacfd03e79cb279a40a86",
+      "words": 2277,
+      "fragment_words": [
+        231,
+        545,
+        733,
+        341,
+        424
+      ],
+      "dialogue_start_percent": 35.14
+    },
+    {
+      "id": "119",
+      "title": "Глава 119. Место над стойкой",
+      "source_sha256": "f42de3acb66ab423ca5348bb3fb523d64aae2adcb5376bf8b24be0f899a83488",
+      "words": 1801,
+      "fragment_words": [
+        302,
+        431,
+        592,
+        472
+      ],
+      "dialogue_start_percent": 46.67
+    },
+    {
+      "id": "120",
+      "title": "Глава 120. Третий замок",
+      "source_sha256": "fdcdb8ec65913d989d1237e11e1363e5a06d77c5e184515c47af75e8e1a2865a",
+      "words": 3666,
+      "fragment_words": [
+        301,
+        403,
+        258,
+        437,
+        533,
+        551,
+        506,
+        410,
+        264
+      ],
+      "dialogue_start_percent": 26.19
+    },
+    {
+      "id": "121",
+      "title": "Глава 121. Свободный вечер",
+      "source_sha256": "735a82f8d5654cab9c71693fd7bf93a0b63a6325eb840f14398b25c2eb2285bd",
+      "words": 1972,
+      "fragment_words": [
+        197,
+        509,
+        171,
+        609,
+        196,
+        287
+      ],
+      "dialogue_start_percent": 25.27
+    },
+    {
+      "id": "122",
+      "title": "Глава 122. Урок на кухне",
+      "source_sha256": "9b9457f7d9b46d3200c040a813065338fb002bde78404eff417223faf531389f",
+      "words": 2071,
+      "fragment_words": [
+        416,
+        330,
+        190,
+        547,
+        584
+      ],
+      "dialogue_start_percent": 37.61
+    },
+    {
+      "id": "123",
+      "title": "Глава 123. Долг за ограду",
+      "source_sha256": "d4cd3c78df3a8d0a038ffc8f1270fae84d699970bb2852dac63559aaa0b326e0",
+      "words": 2188,
+      "fragment_words": [
+        225,
+        340,
+        297,
+        380,
+        302,
+        460,
+        180
+      ],
+      "dialogue_start_percent": 37.39
+    },
+    {
+      "id": "124",
+      "title": "Глава 124. Летний постоялец",
+      "source_sha256": "17c28a423e701b1ce0406b3af3902512cb38b6d2b936e88314b724ab6464332b",
+      "words": 2194,
+      "fragment_words": [
+        476,
+        636,
+        573,
+        506
+      ],
+      "dialogue_start_percent": 51.46
+    },
+    {
+      "id": "125",
+      "title": "Глава 125. Плата за известие",
+      "source_sha256": "813c0e95263595fde8ae9eba9a65ce825daa6eaeef0a6e532d7641e10c312882",
+      "words": 1759,
+      "fragment_words": [
+        279,
+        1005,
+        471
+      ],
+      "dialogue_start_percent": 52.75
+    },
+    {
+      "id": "126",
+      "title": "Глава 126. День, который удался",
+      "source_sha256": "abbe0cafc33976e8a1523ed991c6f80dc8280c4c5a76649356cf6ed38700aad4",
+      "words": 1888,
+      "fragment_words": [
+        235,
+        326,
+        324,
+        403,
+        596
+      ],
+      "dialogue_start_percent": 46.28
+    },
+    {
+      "id": "127",
+      "title": "Глава 127. Доска готова",
+      "source_sha256": "93990653637843669e4c143ee580d7bffdc59b867cb81be749f01865719ae439",
+      "words": 2068,
+      "fragment_words": [
+        290,
+        484,
+        602,
+        525,
+        164
+      ],
+      "dialogue_start_percent": 55.73
+    },
+    {
+      "id": "128",
+      "title": "Глава 128. После ухода Мэри",
+      "source_sha256": "e7f41c22f443cca81adfd364a0adcf4efc320cef666dc0deecb941a06feeb0c4",
+      "words": 3807,
+      "fragment_words": [
+        860,
+        919,
+        874,
+        348,
+        645,
+        157
+      ],
+      "dialogue_start_percent": 32.6
+    },
+    {
+      "id": "129",
+      "title": "Глава 129. За ниткой",
+      "source_sha256": "44f7f7ae8cb4b1c691a3add9dc70cd835905d26d8c480f499082fb3126d4dda6",
+      "words": 3062,
+      "fragment_words": [
+        426,
+        553,
+        660,
+        1420
+      ],
+      "dialogue_start_percent": 54.58
+    },
+    {
+      "id": "130",
+      "title": "Глава 130. Одна ездка",
+      "source_sha256": "b070d5f95bc64474372222577a38bc9dce2063d0d6f525170b3b97c6ee92272f",
+      "words": 3095,
+      "fragment_words": [
+        497,
+        664,
+        845,
+        663,
+        423
+      ],
+      "dialogue_start_percent": 60.2
+    },
+    {
+      "id": "131",
+      "title": "Глава 131. Плата внесена",
+      "source_sha256": "b385698ac786b97aa7030c61a979e62ab0a2b3f6e8363087780ca1dc4f2245b4",
+      "words": 2958,
+      "fragment_words": [
+        368,
+        619,
+        667,
+        787,
+        514
+      ],
+      "dialogue_start_percent": 56.85
+    },
+    {
+      "id": "132",
+      "title": "Глава 132. Кого разбудить",
+      "source_sha256": "80676254e42ad8b599c040896b3babf9981d5378be347af9e5c5ab79b4a324ce",
+      "words": 3074,
+      "fragment_words": [
+        377,
+        441,
+        714,
+        943,
+        596
+      ],
+      "dialogue_start_percent": 56.7
+    },
+    {
+      "id": "epilogue",
+      "title": "Эпилог. Второй экземпляр",
+      "source_sha256": "b3ede975f06fb0437f19c23ecad8b6c624f30213e66a34fdf96741ec1c42f5a1",
+      "words": 2412,
+      "fragment_words": [
+        308,
+        573,
+        731,
+        536,
+        261
+      ],
+      "dialogue_start_percent": 11.54
+    }
+  ],
+  "main_chapter_mean": 2377.65,
+  "main_chapter_median": 2360.5,
+  "long_chapters": [
+    "032",
+    "041",
+    "048",
+    "078",
+    "082",
+    "090",
+    "098",
+    "105",
+    "112",
+    "120",
+    "128"
+  ],
+  "fragments_over_900": [
+    "001",
+    "003",
+    "005",
+    "006",
+    "020",
+    "022",
+    "023",
+    "024",
+    "027",
+    "031",
+    "033",
+    "034",
+    "035",
+    "037",
+    "038",
+    "042",
+    "043",
+    "046",
+    "047",
+    "049",
+    "050",
+    "051",
+    "053",
+    "059",
+    "060",
+    "070",
+    "071",
+    "072",
+    "078",
+    "080",
+    "082",
+    "083",
+    "084",
+    "085",
+    "086",
+    "088",
+    "090",
+    "096",
+    "097",
+    "098",
+    "099",
+    "100",
+    "102",
+    "104",
+    "108",
+    "125",
+    "128",
+    "129",
+    "132"
+  ],
+  "five_chapter_windows": [
+    {
+      "first": "128",
+      "last": "132",
+      "words": 15996
+    },
+    {
+      "first": "082",
+      "last": "086",
+      "words": 15367
+    },
+    {
+      "first": "098",
+      "last": "102",
+      "words": 15012
+    },
+    {
+      "first": "127",
+      "last": "131",
+      "words": 14990
+    },
+    {
+      "first": "075",
+      "last": "079",
+      "words": 14739
+    },
+    {
+      "first": "076",
+      "last": "080",
+      "words": 14612
+    },
+    {
+      "first": "081",
+      "last": "085",
+      "words": 14390
+    },
+    {
+      "first": "097",
+      "last": "101",
+      "words": 14305
+    },
+    {
+      "first": "044",
+      "last": "048",
+      "words": 14289
+    },
+    {
+      "first": "104",
+      "last": "108",
+      "words": 14284
+    },
+    {
+      "first": "105",
+      "last": "109",
+      "words": 14209
+    },
+    {
+      "first": "126",
+      "last": "130",
+      "words": 13920
+    },
+    {
+      "first": "078",
+      "last": "082",
+      "words": 13911
+    },
+    {
+      "first": "069",
+      "last": "073",
+      "words": 13778
+    },
+    {
+      "first": "074",
+      "last": "078",
+      "words": 13709
+    },
+    {
+      "first": "080",
+      "last": "084",
+      "words": 13544
+    },
+    {
+      "first": "101",
+      "last": "105",
+      "words": 13501
+    },
+    {
+      "first": "041",
+      "last": "045",
+      "words": 13407
+    },
+    {
+      "first": "102",
+      "last": "106",
+      "words": 13321
+    },
+    {
+      "first": "077",
+      "last": "081",
+      "words": 13260
+    },
+    {
+      "first": "094",
+      "last": "098",
+      "words": 13159
+    },
+    {
+      "first": "079",
+      "last": "083",
+      "words": 13150
+    },
+    {
+      "first": "083",
+      "last": "087",
+      "words": 13133
+    },
+    {
+      "first": "040",
+      "last": "044",
+      "words": 13106
+    },
+    {
+      "first": "086",
+      "last": "090",
+      "words": 13092
+    },
+    {
+      "first": "045",
+      "last": "049",
+      "words": 13089
+    },
+    {
+      "first": "088",
+      "last": "092",
+      "words": 13085
+    },
+    {
+      "first": "084",
+      "last": "088",
+      "words": 13081
+    },
+    {
+      "first": "095",
+      "last": "099",
+      "words": 13040
+    },
+    {
+      "first": "070",
+      "last": "074",
+      "words": 13029
+    },
+    {
+      "first": "103",
+      "last": "107",
+      "words": 12954
+    },
+    {
+      "first": "085",
+      "last": "089",
+      "words": 12950
+    },
+    {
+      "first": "071",
+      "last": "075",
+      "words": 12933
+    },
+    {
+      "first": "046",
+      "last": "050",
+      "words": 12932
+    },
+    {
+      "first": "039",
+      "last": "043",
+      "words": 12920
+    },
+    {
+      "first": "028",
+      "last": "032",
+      "words": 12874
+    },
+    {
+      "first": "089",
+      "last": "093",
+      "words": 12867
+    },
+    {
+      "first": "038",
+      "last": "042",
+      "words": 12811
+    },
+    {
+      "first": "108",
+      "last": "112",
+      "words": 12790
+    },
+    {
+      "first": "072",
+      "last": "076",
+      "words": 12746
+    },
+    {
+      "first": "096",
+      "last": "100",
+      "words": 12725
+    },
+    {
+      "first": "090",
+      "last": "094",
+      "words": 12704
+    },
+    {
+      "first": "073",
+      "last": "077",
+      "words": 12667
+    },
+    {
+      "first": "047",
+      "last": "051",
+      "words": 12638
+    },
+    {
+      "first": "031",
+      "last": "035",
+      "words": 12613
+    },
+    {
+      "first": "125",
+      "last": "129",
+      "words": 12584
+    },
+    {
+      "first": "037",
+      "last": "041",
+      "words": 12546
+    },
+    {
+      "first": "032",
+      "last": "036",
+      "words": 12526
+    },
+    {
+      "first": "062",
+      "last": "066",
+      "words": 12465
+    },
+    {
+      "first": "048",
+      "last": "052",
+      "words": 12419
+    },
+    {
+      "first": "099",
+      "last": "103",
+      "words": 12402
+    },
+    {
+      "first": "068",
+      "last": "072",
+      "words": 12360
+    },
+    {
+      "first": "060",
+      "last": "064",
+      "words": 12340
+    },
+    {
+      "first": "063",
+      "last": "067",
+      "words": 12335
+    },
+    {
+      "first": "030",
+      "last": "034",
+      "words": 12333
+    },
+    {
+      "first": "100",
+      "last": "104",
+      "words": 12306
+    },
+    {
+      "first": "042",
+      "last": "046",
+      "words": 12209
+    },
+    {
+      "first": "051",
+      "last": "055",
+      "words": 12200
+    },
+    {
+      "first": "029",
+      "last": "033",
+      "words": 12196
+    },
+    {
+      "first": "043",
+      "last": "047",
+      "words": 12115
+    },
+    {
+      "first": "050",
+      "last": "054",
+      "words": 12111
+    },
+    {
+      "first": "016",
+      "last": "020",
+      "words": 12103
+    },
+    {
+      "first": "120",
+      "last": "124",
+      "words": 12091
+    },
+    {
+      "first": "087",
+      "last": "091",
+      "words": 12018
+    },
+    {
+      "first": "091",
+      "last": "095",
+      "words": 11951
+    },
+    {
+      "first": "117",
+      "last": "121",
+      "words": 11914
+    },
+    {
+      "first": "116",
+      "last": "120",
+      "words": 11879
+    },
+    {
+      "first": "106",
+      "last": "110",
+      "words": 11873
+    },
+    {
+      "first": "092",
+      "last": "096",
+      "words": 11792
+    },
+    {
+      "first": "118",
+      "last": "122",
+      "words": 11787
+    },
+    {
+      "first": "052",
+      "last": "056",
+      "words": 11781
+    },
+    {
+      "first": "017",
+      "last": "021",
+      "words": 11741
+    },
+    {
+      "first": "107",
+      "last": "111",
+      "words": 11722
+    },
+    {
+      "first": "124",
+      "last": "128",
+      "words": 11716
+    },
+    {
+      "first": "109",
+      "last": "113",
+      "words": 11701
+    },
+    {
+      "first": "119",
+      "last": "123",
+      "words": 11698
+    },
+    {
+      "first": "059",
+      "last": "063",
+      "words": 11696
+    },
+    {
+      "first": "093",
+      "last": "097",
+      "words": 11695
+    },
+    {
+      "first": "033",
+      "last": "037",
+      "words": 11573
+    },
+    {
+      "first": "034",
+      "last": "038",
+      "words": 11538
+    },
+    {
+      "first": "067",
+      "last": "071",
+      "words": 11520
+    },
+    {
+      "first": "111",
+      "last": "115",
+      "words": 11516
+    },
+    {
+      "first": "066",
+      "last": "070",
+      "words": 11478
+    },
+    {
+      "first": "035",
+      "last": "039",
+      "words": 11417
+    },
+    {
+      "first": "061",
+      "last": "065",
+      "words": 11355
+    },
+    {
+      "first": "058",
+      "last": "062",
+      "words": 11203
+    },
+    {
+      "first": "036",
+      "last": "040",
+      "words": 11179
+    },
+    {
+      "first": "110",
+      "last": "114",
+      "words": 11105
+    },
+    {
+      "first": "049",
+      "last": "053",
+      "words": 11051
+    },
+    {
+      "first": "064",
+      "last": "068",
+      "words": 11002
+    },
+    {
+      "first": "112",
+      "last": "116",
+      "words": 10991
+    },
+    {
+      "first": "018",
+      "last": "022",
+      "words": 10790
+    },
+    {
+      "first": "055",
+      "last": "059",
+      "words": 10583
+    },
+    {
+      "first": "053",
+      "last": "057",
+      "words": 10538
+    },
+    {
+      "first": "027",
+      "last": "031",
+      "words": 10493
+    },
+    {
+      "first": "020",
+      "last": "024",
+      "words": 10285
+    },
+    {
+      "first": "056",
+      "last": "060",
+      "words": 10231
+    },
+    {
+      "first": "026",
+      "last": "030",
+      "words": 10224
+    },
+    {
+      "first": "019",
+      "last": "023",
+      "words": 10205
+    },
+    {
+      "first": "121",
+      "last": "125",
+      "words": 10184
+    },
+    {
+      "first": "054",
+      "last": "058",
+      "words": 10178
+    },
+    {
+      "first": "002",
+      "last": "006",
+      "words": 10152
+    },
+    {
+      "first": "025",
+      "last": "029",
+      "words": 10136
+    },
+    {
+      "first": "057",
+      "last": "061",
+      "words": 10130
+    },
+    {
+      "first": "122",
+      "last": "126",
+      "words": 10100
+    },
+    {
+      "first": "123",
+      "last": "127",
+      "words": 10097
+    },
+    {
+      "first": "115",
+      "last": "119",
+      "words": 10055
+    },
+    {
+      "first": "114",
+      "last": "118",
+      "words": 10019
+    },
+    {
+      "first": "022",
+      "last": "026",
+      "words": 9961
+    },
+    {
+      "first": "004",
+      "last": "008",
+      "words": 9950
+    },
+    {
+      "first": "015",
+      "last": "019",
+      "words": 9927
+    },
+    {
+      "first": "003",
+      "last": "007",
+      "words": 9924
+    },
+    {
+      "first": "014",
+      "last": "018",
+      "words": 9893
+    },
+    {
+      "first": "024",
+      "last": "028",
+      "words": 9873
+    },
+    {
+      "first": "065",
+      "last": "069",
+      "words": 9868
+    },
+    {
+      "first": "009",
+      "last": "013",
+      "words": 9726
+    },
+    {
+      "first": "005",
+      "last": "009",
+      "words": 9714
+    },
+    {
+      "first": "008",
+      "last": "012",
+      "words": 9695
+    },
+    {
+      "first": "013",
+      "last": "017",
+      "words": 9625
+    },
+    {
+      "first": "011",
+      "last": "015",
+      "words": 9616
+    },
+    {
+      "first": "010",
+      "last": "014",
+      "words": 9577
+    },
+    {
+      "first": "023",
+      "last": "027",
+      "words": 9504
+    },
+    {
+      "first": "006",
+      "last": "010",
+      "words": 9485
+    },
+    {
+      "first": "012",
+      "last": "016",
+      "words": 9425
+    },
+    {
+      "first": "113",
+      "last": "117",
+      "words": 9412
+    },
+    {
+      "first": "001",
+      "last": "005",
+      "words": 9293
+    },
+    {
+      "first": "007",
+      "last": "011",
+      "words": 9187
+    },
+    {
+      "first": "021",
+      "last": "025",
+      "words": 9126
+    }
+  ],
+  "method": "Words include headings in totals; fragment words exclude headers and scene-break markers. Dialogue start is only a proxy. Thresholds are triage markers, not defects."
+}
