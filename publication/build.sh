@@ -8,11 +8,12 @@ else
 fi
 cover="${1:-}"
 if [[ -z "$cover" && -f source/cover-original.png ]]; then cover=source/cover-original.png; fi
+if [[ -z "$cover" && -f source/image.png ]]; then cover=source/image.png; fi
 if [[ -z "$cover" && -f source/image.webp ]]; then cover=source/image.webp; fi
 args=(--manuscript "$manuscript" --output output)
 if [[ -n "$cover" ]]; then args+=(--cover "$cover"); fi
 python3 tools/build.py "${args[@]}"
-swiftc -O tools/build_pdf.swift -o output/build_pdf
+swiftc -module-cache-path output/swift-cache -O tools/build_pdf.swift -o output/build_pdf
 pdf_args=(output/book.json 'output/Каменные врата.pdf')
 if [[ -n "$cover" ]]; then pdf_args+=(output/cover.jpg); fi
 output/build_pdf "${pdf_args[@]}"
