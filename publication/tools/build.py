@@ -70,7 +70,7 @@ def build_epub(chapters,cover,out):
     if cover:
         add('cover',TITLE,'<div class="cover"><img src="cover.jpg" alt="Обложка"/></div>')
         manifest.append('<item id="cover-image" href="cover.jpg" media-type="image/jpeg" properties="cover-image"/>')
-    add('title',TITLE,f'<div class="title"><h1>{TITLE}</h1><p>Хроника Убийцы Короля</p><p>День третий</p><p class="notice">{esc(NOTICE)}</p></div>')
+    add('title',TITLE,f'<div class="title"><h1>{TITLE}</h1><p>Хроника убийцы короля:</p><p>День третий</p><p class="notice">{esc(NOTICE)}</p></div>')
     for idx,(part,items) in enumerate(group(chapters)):
         sub=[]
         if part:

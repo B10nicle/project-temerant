@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Independent content and navigation audit for the preview edition."""
+"""Independent content and navigation audit for the reading edition."""
 import argparse, base64, hashlib, json, posixpath, re, subprocess, zipfile
 from pathlib import Path
 from xml.etree import ElementTree as ET

@@ -128,11 +128,11 @@ if hasCover, let image=NSImage(contentsOfFile:args[3]), let cg=image.cgImage(for
 }
 begin()
 centerWrapped(book.title.uppercased(),font:NSFont(name:"Georgia",size:26)!,y:307,height:110)
-line("ХРОНИКА УБИЙЦЫ КОРОЛЯ",font:smallFont,x:0,y:279,align:.center,width:W)
+line("ХРОНИКА УБИЙЦЫ КОРОЛЯ:",font:smallFont,x:0,y:279,align:.center,width:W)
 line("ДЕНЬ ТРЕТИЙ",font:headFont,x:0,y:249,align:.center,width:W)
 end()
 begin();centerWrapped(book.notice,font:bodyFont,y:290,height:85,color:quiet)
-centerWrapped("Пробное издание · декабрь 2026",font:smallFont,y:230,height:30,color:quiet);end()
+centerWrapped("Версия 1.0 · декабрь 2026",font:smallFont,y:230,height:30,color:quiet);end()
 for j in 0..<tocCount {
     begin()
     line(j==0 ? "Оглавление":"Оглавление · продолжение",font:headFont,x:inner,y:H-top-10)
