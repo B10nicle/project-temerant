@@ -4,7 +4,7 @@ import argparse, base64, hashlib, html, json, re, uuid, zipfile
 from pathlib import Path
 from xml.etree import ElementTree as ET
 
-TITLE = 'Каменные врата'
+TITLE = 'Двери из камня'
 NOTICE = 'Неофициальная версия третьего дня. Не является произведением Патрика Ротфусса или официальным продолжением цикла.'
 ID = 'urn:uuid:' + str(uuid.uuid5(uuid.NAMESPACE_URL, 'https://github.com/B10nicle/project-temerant/reading-edition'))
 PARTS = [(1,'Часть первая. Второй голос'),(21,'Часть вторая. Право прохода'),(43,'Часть третья. Дом на два берега'),(67,'Часть четвёртая. За час до колокола'),(91,'Часть пятая. Человек, которого не было'),(113,'Часть шестая. Собственной рукой')]
@@ -25,7 +25,7 @@ def load(src):
             else: kind, value='p',line
             blocks.append({'kind':kind,'text':value})
         chapters.append({'id':name[:-3], 'title':title, 'blocks':blocks, 'sha256':hashlib.sha256(text.encode()).hexdigest(), 'words':len(WORD.findall(text))})
-    assert len(chapters)==134 and sum(c['words'] for c in chapters)==317711
+    assert len(chapters)==134 and sum(c['words'] for c in chapters)==317712
     return chapters
 
 def group(chapters):
@@ -88,7 +88,7 @@ def build_epub(chapters,cover,out):
     manifest+=['<item id="nav" href="nav.xhtml" media-type="application/xhtml+xml" properties="nav"/>','<item id="css" href="book.css" media-type="text/css"/>','<item id="ncx" href="toc.ncx" media-type="application/x-dtbncx+xml"/>']
     # Display the clickable contents immediately after title.
     i=spine.index('<itemref idref="title"/>');spine.insert(i+1,'<itemref idref="nav"/>')
-    opf=f'''<?xml version="1.0" encoding="utf-8"?><package xmlns="http://www.idpf.org/2007/opf" version="3.0" unique-identifier="bookid" xml:lang="ru"><metadata xmlns:dc="http://purl.org/dc/elements/1.1/"><dc:identifier id="bookid">{ID}</dc:identifier><dc:title>{TITLE}</dc:title><dc:language>ru</dc:language><dc:description>{esc(NOTICE)}</dc:description><meta property="dcterms:modified">2026-12-21T18:00:00Z</meta>{'<meta name="cover" content="cover-image"/>' if cover else ''}</metadata><manifest>{''.join(manifest)}</manifest><spine toc="ncx">{''.join(spine)}</spine></package>'''
+    opf=f'''<?xml version="1.0" encoding="utf-8"?><package xmlns="http://www.idpf.org/2007/opf" version="3.0" unique-identifier="bookid" xml:lang="ru"><metadata xmlns:dc="http://purl.org/dc/elements/1.1/"><dc:identifier id="bookid">{ID}</dc:identifier><dc:title>{TITLE}</dc:title><dc:language>ru</dc:language><dc:description>{esc(NOTICE)}</dc:description><meta property="dcterms:modified">2026-12-26T00:00:00Z</meta>{'<meta name="cover" content="cover-image"/>' if cover else ''}</metadata><manifest>{''.join(manifest)}</manifest><spine toc="ncx">{''.join(spine)}</spine></package>'''
     toc=f'''<?xml version="1.0" encoding="utf-8"?><ncx xmlns="http://www.daisy.org/z3986/2005/ncx/" version="2005-1" xml:lang="ru"><head><meta name="dtb:uid" content="{ID}"/><meta name="dtb:depth" content="2"/><meta name="dtb:totalPageCount" content="0"/><meta name="dtb:maxPageNumber" content="0"/></head><docTitle><text>{TITLE}</text></docTitle><navMap>{''.join(ncx)}</navMap></ncx>'''
     with zipfile.ZipFile(out,'w',compression=zipfile.ZIP_DEFLATED) as z:
         z.writestr('mimetype','application/epub+zip',compress_type=zipfile.ZIP_STORED)
@@ -116,7 +116,7 @@ def build_fb2(chapters,cover,out):
     a=elem(ti,'author');elem(a,'first-name','');elem(a,'last-name','');elem(ti,'book-title',TITLE);annot=elem(ti,'annotation');elem(annot,'p',NOTICE)
     if cover:
         cp=elem(ti,'coverpage');elem(cp,'image',**{'{'+xl+'}href':'#cover.jpg'})
-    elem(ti,'lang','ru');di=elem(desc,'document-info');a=elem(di,'author');elem(a,'first-name','');elem(a,'last-name','');elem(di,'date','21 декабря 2026 года',value='2026-12-21');elem(di,'id',ID);elem(di,'version','1.0')
+    elem(ti,'lang','ru');di=elem(desc,'document-info');a=elem(di,'author');elem(a,'first-name','');elem(a,'last-name','');elem(di,'date','26 декабря 2026 года',value='2026-12-26');elem(di,'id',ID);elem(di,'version','1.0')
     body=elem(root,'body')
     for part,items in group(chapters):
         parent=body

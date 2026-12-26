@@ -2,7 +2,7 @@
 """Check every PDF chapter, TOC row, footer and paragraph split using PDFKit extraction."""
 import argparse, bisect, json, re, unicodedata, hashlib
 from pathlib import Path
-from build import group, PARTS
+from build import group, PARTS, TITLE
 
 def norm(s): return re.sub(r'\s+','',unicodedata.normalize('NFKC', s))
 
@@ -57,7 +57,7 @@ def check(src, out):
                 splits+=1
                 if line_ranges[k-1][0]<=a:orphans.append((cid,page))
                 if line_ranges[k][1]>=b:widows.append((cid,page+1))
-    report={'pages':len(pages),'toc_links_verified':len(rows),'text_sections':len(starts),'body_blocks':parsed_paragraphs,'normalized_text_characters':extracted_chars,'body_footers_verified':footer_count,'paragraph_splits':splits,'possible_orphans':len(orphans),'possible_widows':len(widows),'orphan_examples':orphans[:10],'widow_examples':widows[:10],'sha256':hashlib.sha256((out/'Каменные врата.pdf').read_bytes()).hexdigest()}
+    report={'pages':len(pages),'toc_links_verified':len(rows),'text_sections':len(starts),'body_blocks':parsed_paragraphs,'normalized_text_characters':extracted_chars,'body_footers_verified':footer_count,'paragraph_splits':splits,'possible_orphans':len(orphans),'possible_widows':len(widows),'orphan_examples':orphans[:10],'widow_examples':widows[:10],'sha256':hashlib.sha256((out/(TITLE+'.pdf')).read_bytes()).hexdigest()}
     (out/'pdf-audit.json').write_text(json.dumps(report,ensure_ascii=False,indent=2)+'\n')
     print(json.dumps(report,ensure_ascii=False,indent=2))
 
